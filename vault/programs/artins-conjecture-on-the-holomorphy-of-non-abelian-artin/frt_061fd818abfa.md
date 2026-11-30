@@ -6,7 +6,7 @@ title: "Push the frontier: Artins Conjecture on the Holomorphy of Non-Abelian Ar
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/#step-frt_061fd818abfa"
@@ -29,6 +29,7 @@ Prove that every non-trivial irreducible Artin L-function L(s, rho) associated t
 ### Unlocks
 
 - [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/task_36b3eac798c7440e|Audit the A5 induced-character valuation certificate]]
+- [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/frt_e5178cddea1c|Push the frontier: Artins Conjecture on the Holomorphy of Non-Abelian Artin L-Functions]]
 
 <!-- agihome:end -->
 

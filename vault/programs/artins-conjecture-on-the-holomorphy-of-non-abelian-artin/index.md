@@ -26,9 +26,11 @@ Prove that every non-trivial irreducible Artin L-function L(s, rho) associated t
 ## Steps
 
 - [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/frt_061fd818abfa|Push the frontier: Artins Conjecture on the Holomorphy of Non-Abelian Artin L-Functions]] `verified` · w60
+- [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/task_36b3eac798c7440e|Audit the A5 induced-character valuation certificate]] `verified` · w10
+- [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/frt_e5178cddea1c|Push the frontier: Artins Conjecture on the Holomorphy of Non-Abelian Artin L-Functions]] `verified` · w60
 - [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/pm-061-formalize|Formalize Artins Conjecture on the Holomorphy of Non-Abelian Artin L-Functions in Lean 4]] `verifying` · w20
 - [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/pm-061-frontier|Map barriers, subcases & attack frontier for Artins Conjecture on the Holomorphy of Non-Abelian Artin L-Functions]] `open` · w30
-- [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/task_36b3eac798c7440e|Audit the A5 induced-character valuation certificate]] `verified` · w10
+- [[programs/artins-conjecture-on-the-holomorphy-of-non-abelian-artin/task_1b933deb1bd8a964|Check tame S4 Artin conductors on a quartic field example]] `verified` · w10
 
 <!-- agihome:end -->
 
